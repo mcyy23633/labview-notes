@@ -1,12 +1,24 @@
-# 【初階】【LabVIEW】LabVIEW 連接 ARDUINO
+# 【初階】【LabVIEW】LabVIEW 連接 Arduino
 
-**原文日期：2018-11-18。原文：[【初階】【LebVIEW】【LebVIEW連接ARDUINO】【使用範例】](https://mcyy23633.blogspot.com/2018/11/lebviewlebviewarduino.html)**
-**來源：部落格「DR工坊」搬遷，內容為 Luo 原文。**
+**原文日期：2018-11-18。原文：[【初階】【LabVIEW】【LabVIEW連接Arduino】【使用範例】](https://mcyy23633.blogspot.com/2018/11/lebviewlebviewarduino.html)**
+**來源：部落格「DR工坊」搬遷。**
+
+## 摘要
+
+LabVIEW 經序列埠（Serial）傳送字元給 Arduino，控制接在腳位（pin）22–29 的 8 顆 LED：傳字元 `1`–`8` 點亮對應的 LED，傳 `c` 全部熄滅。
+
+**關鍵字：**LabVIEW、Arduino、序列埠（Serial）、LED、腳位（pin）
+
+## 背景／動機
+
+LabVIEW 可以支援 Arduino 這類硬體，本篇以 8 顆 LED 為範本，練習從 LabVIEW 經序列埠傳送字元，控制 Arduino 腳位輸出。
 
 LabVIEW 連接 Arduino，用 8 顆 LED 做範本：LabVIEW 傳字元 `1`–`8` 過去，
 對應的 LED 就亮，傳 `c` 全部熄滅。LED 接在腳位 22–29。
 
 ![LabVIEW 連接 Arduino 方塊圖](../images/labview-arduino.png)
+
+圖 1：LabVIEW 方塊圖（1030_LabVIEW.vi），以 VISA 序列埠 COM4、傳輸速率 9600 連接 Arduino，傳送字元控制 LED。
 
 ## Arduino 程式碼（8 顆 LED 範本）
 
@@ -75,3 +87,9 @@ void loop() {
 }
 }
 ```
+
+註：程式中 `readbyte` 宣告為 `unsigned`，而 `Serial.read()` 的回傳值為 `int`（無資料時為 -1），兩者型別並不一致；本程式先以 `Serial.available()` 確認有資料才讀取，實務上仍可運作。2018 年原文程式碼維持不變。
+
+## 小結
+
+本篇完成 LabVIEW 經序列埠控制 Arduino 的基本範例：LabVIEW 傳一個字元，Arduino 就點亮對應的 LED 或全部熄滅，傳輸速率 9600，LED 接在腳位 22–29。

@@ -1,7 +1,7 @@
-# 【了解】【LabVIEW】這程式到底是多厲害
+# 【初階】【LabVIEW】這程式到底是多厲害
 
-**原文日期：2018-10-25。原文：[【了解】【LabVIEW】【這程式到底是多厲害】](https://mcyy23633.blogspot.com/2018/10/labview.html)**
-**來源：部落格「DR工坊」搬遷，內容為 Luo 原文。**
+**原文日期：2018-10-25。原文：[【初階】【LabVIEW】【這程式到底是多厲害】](https://mcyy23633.blogspot.com/2018/10/labview.html)**
+**來源：部落格「DR工坊」搬遷。**
 
 小弟我正在學 LabVIEW。
 
@@ -20,6 +20,8 @@
 
 沒錯，他可以支援各種硬體，小朋友也可以一起開發的 Arduino 也在他支援範圍。
 
+相關練習：[LabVIEW 連接 Arduino](arduino-8-leds.md)。
+
 目前最強大的開發小電腦 Raspberry Pi 也是完美支援，
 不管是內用還是外帶外面開發，或者安裝在裡面。
 
@@ -27,19 +29,35 @@
 身為窮窮的研究生，戶頭常常有一千沒一千，
 所以藉由學校管道借來練習的，他可以完美支援 LabVIEW，來實驗與開發各種模擬實戰。
 
+## 小結
+
 以上是我用的設備，此文章對於想升學的學弟妹一些建議，
 這軟體真的要好好摸看看，門檻雖然高，但是只要真的會了，你簡直無所不能，還可以出去接案子。
 
 ![LabVIEW 介紹 1](../images/labview-intro-1.png)
 
+圖 1：LabVIEW 的加法函式圖示。
+
 ![LabVIEW 介紹 2](../images/labview-intro-2.png)
+
+圖 2：以 Waveform Chart 與 Waveform Graph 顯示正弦波的示波器範例（與〈示波器〉一文為同一畫面）。
 
 ![LabVIEW 介紹 3](../images/labview-intro-3.jpg)
 
+圖 3：NI PXI 量測硬體與螢幕上的 LabVIEW 程式。
+
 ![LabVIEW 介紹 4](../images/labview-intro-4.jpg)
+
+圖 4：在工作檯前動手實驗的手繪插圖。
 
 ![LabVIEW 介紹 5](../images/labview-intro-5.jpg)
 
+圖 5：Arduino 光敏電阻接線圖與讀取光強度的 LabVIEW 方塊圖。
+
 ![LabVIEW 介紹 6](../images/labview-intro-6.jpg)
 
+圖 6：Raspberry Pi 2 點亮 LED 的 Blink 範例前置面板（RPI2 Main.vi）。
+
 ![LabVIEW 介紹 7](../images/labview-intro-7.jpg)
+
+圖 7：NI myRIO 開箱照片。
