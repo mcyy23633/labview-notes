@@ -6,9 +6,6 @@
 LabVIEW 連接 Arduino，用 8 顆 LED 做範本：LabVIEW 傳字元 `1`–`8` 過去，
 對應的 LED 就亮，傳 `c` 全部熄滅。LED 接在腳位 22–29。
 
-> 圖片待補：原文的 LabVIEW 截圖存在 Google Keep，公開下載需要登入，正在想辦法取回。
-> 原圖連結：[Google Keep 原圖](https://keep.google.com/u/0/media/v2/1KHZuCLsbcWf0lwO6Cyj4z0z8-ZCdcMfdAqgm0YQmO9yTkcMEGtFYH-Xq43u5a3c/13NTor2hX0Di8PqcNbyWANr9O1GQi3O91UrTFjcClc7Yeni6FG9GmBoqECtGqoeE?accept=image/gif,image/jpeg,image/jpg,image/png,image/webp,audio/aac&sz=1920)
-
 ## Arduino 程式碼（8 顆 LED 範本）
 
 ```cpp
