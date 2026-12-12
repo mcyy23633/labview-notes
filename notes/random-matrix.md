@@ -14,3 +14,33 @@
 
 **相關文章：**[數據矩陣排版](data-matrix-layout.md)、[平行矩陣整理](parallel-matrix.md)、[按鈕排列矩陣](button-matrix.md)、[陣列換位（labview_70）](array-transpose-70.md)、[陣列換位（labview_42）](array-transpose-42.md)
 
+## 研究流程圖、思維圖、時間表
+
+```mermaid
+flowchart TD
+    A["產生隨機數"] --> B["組成矩陣"]
+    B --> C["顯示隨機矩陣"]
+```
+
+```mermaid
+mindmap
+  root((隨機矩陣))
+    隨機數產生
+      產生隨機數值
+    矩陣組成
+      行
+      列
+    顯示
+      隨機矩陣
+```
+
+```mermaid
+timeline
+    title 隨機矩陣：學習歷程
+    section 學習順序
+      階段一 : 閱讀範例截圖
+      階段二 : 觀察隨機矩陣的產生方式
+      階段三 : 動手模仿練習
+    section 發表
+      2018-11-18 : 發表於部落格「DR工坊」
+```

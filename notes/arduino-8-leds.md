@@ -93,3 +93,51 @@ void loop() {
 ## 小結
 
 本篇完成 LabVIEW 經序列埠控制 Arduino 的基本範例：LabVIEW 傳一個字元，Arduino 就點亮對應的 LED 或全部熄滅，傳輸速率 9600，LED 接在腳位 22–29。
+
+## 研究流程圖、思維圖、時間表
+
+```mermaid
+flowchart TD
+    A["開始"] --> B["設定 LED 腳位 22 至 29 為輸出"]
+    B --> C["開啟序列埠 9600"]
+    C --> D["等待 LabVIEW 傳送字元"]
+    D --> E{"收到字元"}
+    E -->|"1 至 8"| F["點亮對應編號的 LED"]
+    E -->|"c"| G["全部 LED 熄滅"]
+    F --> D
+    G --> D
+```
+
+```mermaid
+mindmap
+  root((LabVIEW 連接 Arduino))
+    硬體連接
+      8 顆 LED
+      腳位 22 至 29
+    序列通訊
+      傳輸速率 9600
+      檢查是否有資料
+      讀取一個字元
+    字元對應
+      字元 1 至 8
+        點亮對應 LED
+      字元 c
+        全部 LED 熄滅
+    Arduino 程式
+      setup
+        設定腳位為輸出
+      loop
+        等待字元並判斷
+```
+
+```mermaid
+timeline
+    title LabVIEW 連接 Arduino：製作與發表
+    section 製作步驟
+      接線 : LED 接上腳位 22 至 29
+      撰寫程式 : 開啟序列埠 9600 並設定腳位為輸出
+      傳送測試 : LabVIEW 傳送字元 1 至 8 點亮對應 LED
+      全部熄滅 : 傳送字元 c 關閉全部 LED
+    section 發表
+      2018-11-18 : 發表於部落格「DR工坊」
+```
