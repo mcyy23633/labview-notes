@@ -18,3 +18,44 @@
 下載連結：[Google Drive](https://drive.google.com/open?id=1ZAQXRbAXHugjlSk67qh5ZFzEqBUSX4Sq)
 
 **相關文章：**[加法](addition.md)、[乘法](multiplication.md)
+
+## 研究流程圖、思維圖、時間表
+
+```mermaid
+flowchart TD
+    A["輸入 X = 5、Y = 12"] --> B["X、Y 各自平方"]
+    B --> C["平方相加"]
+    C --> D["開根號得到 Z"]
+    D --> E["前置面板顯示 Z = 13"]
+```
+
+```mermaid
+mindmap
+  root((三角函數))
+    畢氏定理
+      Z 等於 X 平方加 Y 平方再開根號
+    輸入
+      X = 5
+      Y = 12
+    計算
+      平方
+      相加
+      開根號
+    結果
+      Z = 13
+    方塊圖
+      平方方塊
+      加法方塊
+      開根號方塊
+```
+
+```mermaid
+timeline
+    title 三角函數：學習歷程
+    section 學習順序
+      階段一 : 先做加法練習
+      階段二 : 用畢氏定理求斜邊
+      階段三 : 輸入 5 與 12 驗證得到 13
+    section 發表
+      2018-10-25 : 發表於部落格「DR工坊」
+```

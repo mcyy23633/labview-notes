@@ -61,3 +61,46 @@
 ![LabVIEW 介紹 7](../images/labview-intro-7.jpg)
 
 圖 7：NI myRIO 開箱照片。
+
+## 研究流程圖、思維圖、時間表
+
+```mermaid
+flowchart TD
+    A["想做發明、做實驗"] --> B["認識 LabVIEW"]
+    B --> C["打造自己的人機介面"]
+    C --> D["模擬示波器螢幕、按鈕、控制輪與程式界面"]
+    D --> E["支援各種硬體"]
+    E --> F["Arduino、Raspberry Pi、myRIO"]
+    F --> G["做出自己用、別人也能用的商品"]
+```
+
+```mermaid
+mindmap
+  root((這程式到底是多厲害))
+    人機介面
+      模擬示波器螢幕
+      按鈕
+      控制輪
+      程式界面
+    支援硬體
+      Arduino
+      Raspberry Pi
+      NI myRIO
+      NI PXI
+    快速打造
+      沒有的零件可以自己做
+    學習動機
+      Maker 的必殺武器
+      做出人性化的商品
+```
+
+```mermaid
+timeline
+    title 認識 LabVIEW：學習歷程
+    section 學習順序
+      階段一 : 認識 LabVIEW 與人機介面
+      階段二 : 看示波器與加法函式的範例
+      階段三 : 認識支援的硬體
+    section 發表
+      2018-10-25 : 發表於部落格「DR工坊」
+```
